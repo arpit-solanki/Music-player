@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WavePlay Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            🎵 WavePlay
+        </div>
+
+        <div class="header-buttons">
+
+            <!-- VERY VISIBLE ADD SONG BUTTON -->
+
+            <label for="songUpload" class="add-song">
+                📁 Add Songs
+            </label>
+
+            <input
+                type="file"
+                id="songUpload"
+                accept=".mp3,.wav,.ogg,.m4a,audio/*"
+                multiple
+                hidden
+            >
+
+            <button id="darkMode">
+                🌙
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <section class="welcome">
+
+            <div>
+
+                <p>YOUR MUSIC</p>
+
+                <h1>
+                    My Music Player
+                </h1>
+
+                <span>
+                    Add your MP3 songs and start listening.
+                </span>
+
+            </div>
+
+            <div class="big-music-icon">
+                🎧
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH -->
+
+        <div class="search">
+
+            🔍
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search your songs..."
+            >
+
+        </div>
+
+
+        <!-- SONGS -->
+
+        <section class="playlist">
+
+            <div class="playlist-title">
+
+                <h2>
+                    My Playlist
+                </h2>
+
+                <span id="songNumber">
+                    0 songs
+                </span>
+
+            </div>
+
+
+            <div id="songs">
+
+                <div class="no-song">
+
+                    <div>
+                        🎵
+                    </div>
+
+                    <h3>
+                        No songs added yet
+                    </h3>
+
+                    <p>
+                        Click the "📁 Add Songs" button above
+                        to choose MP3 files from your computer.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MUSIC PLAYER -->
+
+    <footer class="player">
+
+        <div class="current">
+
+            <div id="cover">
+                🎵
+            </div>
+
+            <div class="current-info">
+
+                <strong id="currentTitle">
+                    No song selected
+                </strong>
+
+                <span id="currentArtist">
+                    Add a song to start
+                </span>
+
+            </div>
+
+            <button id="like">
+                ♡
+            </button>
+
+        </div>
+
+
+        <div class="controls">
+
+            <div class="control-buttons">
+
+                <button id="shuffle">
+                    🔀
+                </button>
+
+                <button id="previous">
+                    ⏮
+                </button>
+
+                <button id="play">
+                    ▶
+                </button>
+
+                <button id="next">
+                    ⏭
+                </button>
+
+                <button id="repeat">
+                    🔁
+                </button>
+
+            </div>
+
+
+            <div class="progress">
+
+                <span id="currentTime">
+                    0:00
+                </span>
+
+                <input
+                    type="range"
+                    id="progressBar"
+                    min="0"
+                    max="100"
+                    value="0"
+                >
+
+                <span id="totalTime">
+                    0:00
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="volume">
+
+            <button id="mute">
+                🔊
+            </button>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.8"
+            >
+
+        </div>
+
+    </footer>
+
+</div>
+
+
+<audio id="audio"></audio>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
